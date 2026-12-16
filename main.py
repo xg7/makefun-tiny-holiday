@@ -15,6 +15,8 @@ ENTRY = (
 
 # The gate: /output/entry.txt must be UTF-8 text of 1 to 140 characters.
 # One name, one way to celebrate, nothing wasted.
+# The celebration is the whole point: leftovers, eaten like a feast.
+# A holiday anyone can celebrate tonight, with what is already in the fridge.
 assert 1 <= len(ENTRY) <= 140, "entry must be 1-140 characters"
 assert ENTRY == ENTRY.strip(), "entry must not start or end with whitespace"
 assert ENTRY.endswith("."), "entry must end with a period: one sentence"
